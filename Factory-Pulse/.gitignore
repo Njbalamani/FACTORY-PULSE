@@ -1,0 +1,30 @@
+# Java
+backend/target/
+*.class
+*.log
+hs_err_pid*
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment
+.env
+.env.local
+backend/.env
+
+# Runtime uploads
+uploads/
+backend/uploads/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.mv.db
+*.trace.db
